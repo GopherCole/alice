@@ -1,0 +1,3 @@
+cd /home/user/alice
+git remote set-url origin git@github.com:GopherCole/alice.git
+git push -u origin claude/web-setup-F0ahD
